@@ -1,0 +1,38 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment & secrets
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+
+# Local test data storage
+/data/
+data/
+
+# Sprint 2 private rules & generated style profile
+config/privacy_rules.yaml
+soul/STYLE_PROFILE.md
+LEGADO_KARINA*.md
+
+# Layer 2 (local/private)
+brain/layer2/

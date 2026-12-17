@@ -1,0 +1,19 @@
+services:
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bigc-twin-bot
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    env_file:
+      - .env.local
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./brain:/app/brain:ro
+      - ${DATA_DIR:-/media/dearbigc/DATOS/bigC}:/data

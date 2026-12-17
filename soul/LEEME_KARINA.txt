@@ -1,0 +1,25 @@
+LEEME — Kit de Legado (dearbigC TWIN)
+=====================================
+
+Este paquete contiene las llaves de acceso y el exportador para leer todas las
+notas, indicaciones y audios que Claudio dejó guardados para vos (Karina).
+
+Qué hay acá:
+1. `.env.local` -> tiene las credenciales de Supabase y la clave maestra
+   (`VAULT_MASTER_KEY`) que descifra los textos de la bóveda. No la compartas.
+2. `SOUL.md` -> guía de criterio, valores y prioridades que Claudio dejó escritas.
+3. `scripts/export_legacy.py` -> programa que descarga y descifra todos los
+   mensajes de legado en un archivo de texto legible (`LEGADO_KARINA_*.md`).
+
+Cómo generar el archivo legible (si estás en la PC o en Archi):
+  cd /home/dearbigc/miniC
+  .venv/bin/python -m scripts.export_legacy
+
+Dónde están los audios originales (notas de voz):
+- En Archi (disco de datos): `/media/dearbigc/DATOS/bigC/vault/audio/`
+- El archivo `LEGADO_KARINA_*.md` te muestra la ruta exacta de cada audio junto
+  con su transcripción.
+
+Si no tenés a mano la PC configurada, cualquier persona de confianza con
+conocimientos básicos de Python puede correr `scripts/export_legacy.py` usando
+el archivo `.env.local` de este kit.
